@@ -4,3 +4,7 @@ dist
 build
 MANIFEST
 *.egg-info
+.idea
+
+.vscode/
+_version.py
